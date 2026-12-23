@@ -6,11 +6,11 @@ class MqttxCli < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/emqx/MQTTX/releases/download/v1.14.0/mqttx-cli-macos-arm64.tar.gz"
-    sha256 "b4dce61aa7919507f210a00b0cc8187a191c3a3c6ef42d213de46b1cd124381d"
+    url "https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-macos-arm64.tar.gz"
+    sha256 "8c052bf54aa0e4c38664c3222c41de53b2008fe28f079eed8ebba271c3fdba66"
   else
-    url "https://github.com/emqx/MQTTX/releases/download/v1.14.0/mqttx-cli-macos-x64.tar.gz"
-    sha256 "fff3c0f1d49eab5f3e1bd7c3a27f6d449df0c042c1e24d20dc6b3197109bf2d9"
+    url "https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-macos-x64.tar.gz"
+    sha256 "609fdc63f9165e0ead57d1146966c9a82dbb65fca3935404320985a050a99068"
   end
 
   def install
